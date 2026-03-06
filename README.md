@@ -50,14 +50,6 @@ In the Settings tab, configure:
 4. Configure aspect ratio, duration, resolution, and audio
 5. Click "Generate" (video generation may take several minutes)
 
-## Documentation
-
-See the `./docs` folder for detailed API documentation:
-- Image Generation API
-- Video Generation API
-- Model specifications
-- Tutorials
-
 ## License
 
 MIT
